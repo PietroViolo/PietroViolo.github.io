@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Pietro Violo"
   avatar           : "profile.jpg"
-  bio              : "Demography M.Sc., University of Montreal"
+  bio              : 
   location         : "Montreal, Qc."
   employer         :
   pubmed           : 
@@ -176,7 +176,7 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
@@ -185,7 +185,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
