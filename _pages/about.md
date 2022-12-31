@@ -6,6 +6,7 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+{% twitter https://twitter.com/jekyllrb maxwidth=500 limit=5 %}
 ---
 
 I am a Master's student in demography at the University of Montreal, working with Professor Nadine Ouellette on questions surrounding mortality and longevity. I am particularly interested in the evolution of the modal age at death, drivers of mortality heterogeneity in a population and alternative data sources, mainly from digital traces.
