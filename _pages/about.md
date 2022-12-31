@@ -15,4 +15,3 @@ Since the beginning of my Master's program, I have also worked as an analyst for
 Twitter feed
 ======
 
-{% twitter https://twitter.com/PietroViolo maxwidth=500 limit=5 %}
