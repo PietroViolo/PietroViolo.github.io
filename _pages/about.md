@@ -15,7 +15,7 @@ Since I started my Master's program, I have also worked as an analyst for the It
 Twitter Feed
 ======
 
-<a href="https://twitter.com/intent/tweet?button_hashtag=pietroviolo&ref_src=twsrc%5Etfw" class="twitter-hashtag-button" data-show-count="false">Tweet #pietroviolo</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<a class="twitter-timeline" href="https://twitter.com/PietroViolo?ref_src=twsrc%5Etfw">Tweets by PietroViolo</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 
