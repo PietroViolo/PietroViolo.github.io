@@ -73,8 +73,7 @@
   display: table-cell;
   vertical-align: top;
   width: 212px;
-  // set width only, for non-square avatars
-  height: 307px;
+  height: 212px;
 
   @include breakpoint($large) {
     display: block;
