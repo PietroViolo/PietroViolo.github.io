@@ -12,12 +12,9 @@ I am a Master's student in demography at the University of Montreal, working wit
 
 Since I started my Master's program, I have also worked as an analyst for the Italian Consulate and for Statistics Canada. On my free time, I enjoy making and sharing data visualizations. All the code for my projects can be found on my [Github](https://github.com/PietroViolo). Please have a look at my work under the portfolio tab.
 
-Twitter Feed
 ======
 
-<a class="twitter-timeline" href="https://twitter.com/PietroViolo?ref_src=twsrc%5Etfw">Tweets by PietroViolo</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
-
+<a class="twitter-timeline" data-dnt="true" href="https://twitter.com/PietroViolo?ref_src=twsrc%5Etfw">Tweets by PietroViolo</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 
