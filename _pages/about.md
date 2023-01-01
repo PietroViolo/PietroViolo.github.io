@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About Me"
-excerpt: "About me"
+excerpt: "Pietro Violo"
 author_profile: true
 redirect_from: 
   - /about/
