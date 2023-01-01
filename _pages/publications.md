@@ -3,14 +3,9 @@ layout: archive
 title: "Publications and Talks"
 permalink: /publications/
 author_profile: true
+redirect_from: 
+  - /publications/
+  - /publications.html
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+## [Sex Differences in COVID-19 Mortality in the United States: A State-Level Analysis](https://www.demogr.mpg.de/en/news_events_6123/news_press_releases_4630/news/mpidr_at_the_european_population_conference_2022_10865)
