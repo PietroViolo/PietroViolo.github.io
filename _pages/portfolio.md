@@ -5,6 +5,12 @@ permalink: /portfolio/
 author_profile: true
 ---
 
+[![](https://i.redd.it/pz3hrmn2ptwa1.jpg)](https://github.com/PietroViolo/murderdata)
+
+[![](https://i.redd.it/gsak9m3e81xa1.jpg)](https://github.com/PietroViolo/smoking_trends)
+
+[![](https://pbs.twimg.com/media/FtoKEHIXgAE9Z8T?format=jpg&name=large)](https://events.rdmobile.com/Events/Info/1798813)
+
 [![](https://i.redd.it/c946g808q60a1.jpg)](https://github.com/PietroViolo/world_population)
 
 [![](https://i.redd.it/z5pnihfbm5191.png)](https://github.com/PietroViolo/typical_house_prices_county)
