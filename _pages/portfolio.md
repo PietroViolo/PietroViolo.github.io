@@ -4,7 +4,7 @@ title: ""
 permalink: /portfolio/
 author_profile: true
 ---
-[![](https://i.redd.it/x2bf06rw6mxa1.jpg)](https://github.com/PietroViolo/india_pop)
+[![](https://github.com/PietroViolo/india_pop/blob/main/Photoshop/India_most_populous_country.jpg)](https://github.com/PietroViolo/india_pop)
 
 [![](https://i.redd.it/pz3hrmn2ptwa1.jpg)](https://github.com/PietroViolo/murderdata)
 
