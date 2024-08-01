@@ -4,6 +4,8 @@ title: ""
 permalink: /portfolio/
 author_profile: true
 ---
+[![](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2F4bfcq0hj7sfd1.jpeg)](https://github.com/PietroViolo/venezuela_elections)
+
 [![](https://i.redd.it/vrwu6eflae6b1.jpg)](https://github.com/PietroViolo/venezuela_exodus)
 
 [![](https://i.redd.it/9vyiqf8p0mza1.jpg)](https://github.com/PietroViolo/india_pop)
