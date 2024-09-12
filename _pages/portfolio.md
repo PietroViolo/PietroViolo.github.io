@@ -4,7 +4,10 @@ title: ""
 permalink: /portfolio/
 author_profile: true
 ---
-[![](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2F4bfcq0hj7sfd1.jpeg)](https://github.com/PietroViolo/venezuela_elections)
+
+[![](https://imgur.com/a/qvPfOqI)](https://github.com/PietroViolo/paris2024)
+
+[![](https://imgur.com/XBAyNlH)](https://github.com/PietroViolo/paris2024)
 
 [![](https://i.redd.it/vrwu6eflae6b1.jpg)](https://github.com/PietroViolo/venezuela_exodus)
 
