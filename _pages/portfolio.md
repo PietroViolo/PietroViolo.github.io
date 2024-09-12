@@ -5,9 +5,9 @@ permalink: /portfolio/
 author_profile: true
 ---
 
-[![](https://imgur.com/a/qvPfOqI)](https://github.com/PietroViolo/paris2024)
+[![](https://i.imgur.com/6Sqbi95.jpeg)](https://github.com/PietroViolo/paris2024)
 
-[![](https://imgur.com/XBAyNlH)](https://github.com/PietroViolo/paris2024)
+[![](https://i.imgur.com/XBAyNlH.jpeg)](https://github.com/PietroViolo/paris2024)
 
 [![](https://i.redd.it/vrwu6eflae6b1.jpg)](https://github.com/PietroViolo/venezuela_exodus)
 
