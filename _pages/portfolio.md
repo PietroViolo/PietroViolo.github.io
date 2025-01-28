@@ -5,6 +5,8 @@ permalink: /portfolio/
 author_profile: true
 ---
 
+[![](https://github.com/PietroViolo/globalBirths/blob/main/Gif/AfricaAsiaEurope.gif)](https://github.com/PietroViolo/globalBirths)
+
 [![](https://i.imgur.com/6Sqbi95.jpeg)](https://github.com/PietroViolo/paris2024)
 
 [![](https://i.imgur.com/XBAyNlH.jpeg)](https://github.com/PietroViolo/paris2024)
