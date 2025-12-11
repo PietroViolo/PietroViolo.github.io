@@ -8,15 +8,24 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in demography at the University of Montreal, working with Professor Nadine Ouellette on questions surrounding mortality and longevity. I am particularly interested in the evolution of the modal age at death, drivers of mortality heterogeneity in a population and alternative data sources, mainly from digital traces.
+I am a PhD candidate in demography at the Université de Montréal, working with Professor Nadine Ouellette on questions surrounding mortality and longevity. My research focuses on the evolution of the modal age at death, the drivers of mortality heterogeneity within populations, and the use of alternative data sources, in particular digital traces such as online obituaries.
 
-I have also worked as an analyst for the Italian Consulate, for Statistics Canada and for Indigenous Services Canada. On my free time, I enjoy making and sharing data visualizations. All the code for my projects can be found on my [Github](https://github.com/PietroViolo). Please have a look at my work under the portfolio tab.
+Methodologically, I work at the intersection of formal demography, statistical modelling and machine learning. I am especially interested in extracting and structuring information from unstructured and semi structured texts, and in building tools that make these data usable for demographic research and public health monitoring.
+
+I have worked as an analyst at Statistics Canada (Demography Centre), at Indigenous Services Canada (Demand Forecasting Unit) and at the Italian Consulate in Montreal. I have also completed research stays at the Max Planck Institute for Demographic Research in Rostock, Germany, and at the Institut national de la recherche scientifique in Québec, Canada.
+
+Beyond academic research, I enjoy public engagement around issues of aging, mortality and social inequalities, and I sometimes contribute to media pieces and opinion columns on these topics. In my free time, I like making and sharing data visualizations and small reproducible projects.
+
+Most of the code for my projects is available on [GitHub](https://github.com/PietroViolo), and you can find a selection of my work under the **Portfolio** tab.
 
 Latest News
 ======
 
-<a class="twitter-timeline" data-dnt="true" href="https://twitter.com/PietroViolo?ref_src=twsrc%5Etfw">Tweets by PietroViolo</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+You can follow my recent activities and updates on LinkedIn.
 
-
-
-
+<script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
+<div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="light" data-type="VERTICAL" data-vanity="YOUR-LINKEDIN-HANDLE" data-version="v1">
+  <a class="badge-base__link LI-simple-link" href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE?trk=profile-badge">
+    Pietro Violo
+  </a>
+</div>
